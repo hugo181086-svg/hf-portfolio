@@ -37,10 +37,31 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-ser
 .hero .stats{display:none}
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr;min-height:0;padding:60px 0;gap:32px}.hero h1{font-size:clamp(2.35rem,6vw,3.3rem)}.hero-art{aspect-ratio:16/10;max-height:380px}}
 @media(max-width:580px){.hero-grid{padding:43px 0}.hero h1{font-size:clamp(2.05rem,9vw,2.7rem)}.hero-identity strong{font-size:1rem}.hero-art{aspect-ratio:4/3}}
+
+/* Galería y docencia */
+[hidden]{display:none!important}
+.nav-inner{flex-wrap:wrap}.links{gap:16px}.nav{position:sticky}
+section[id]{scroll-margin-top:110px}
+.portal-filters{display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 12px}
+.portal-filters label{display:flex;flex-direction:column;gap:5px;font-size:.79rem;color:var(--muted);font-weight:700}
+.portal-filters input,.portal-filters select{width:100%;min-width:0;padding:11px 12px;border:1px solid #c9d9cc;border-radius:8px;background:white;color:var(--ink);font:inherit;font-weight:400}
+.album{margin-top:34px}.album h3{font-size:1.28rem;margin:0 0 13px}.album-grid,.teaching-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.field-card,.teaching-card{min-width:0;overflow:hidden;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 6px 22px #102d290b}
+.field-photo{border:0;padding:0;background:#e6eee5;width:100%;display:block;cursor:zoom-in;aspect-ratio:4/3;overflow:hidden;position:relative}
+.field-photo img{width:100%;height:100%;object-fit:cover;display:block}.field-photo:hover img{transform:scale(1.04)}.field-photo img{transition:transform .2s}
+.field-photo span{position:absolute;bottom:8px;right:8px;background:#102d29dc;color:white;border-radius:7px;padding:4px 9px;font-size:.75rem}
+.field-body,.teaching-body{padding:19px}.field-body h4,.teaching-body h3{margin:8px 0;font-size:1.05rem;line-height:1.35;overflow-wrap:anywhere}.field-body p,.teaching-body p{font-size:.9rem;color:var(--muted);margin:8px 0;overflow-wrap:anywhere}
+.field-meta{font-size:.75rem;color:var(--muted);overflow-wrap:anywhere}.teaching-card{display:flex;flex-direction:column}.teaching-body{display:flex;flex-direction:column;flex:1}
+.teaching-cover{aspect-ratio:16/9;background:linear-gradient(140deg,#235641,#102d29);display:flex;align-items:center;justify-content:center;color:#c0e6c3;font-size:1.3rem;font-weight:700;letter-spacing:.03em;overflow:hidden}.teaching-cover img{width:100%;height:100%;object-fit:cover}
+.material-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:15px}.material-actions a,.material-actions button{font:inherit;font-size:.8rem;font-weight:700;border:1px solid #cadbcf;background:#f1f7ef;color:#245b49;border-radius:8px;padding:9px 10px;text-decoration:none;cursor:pointer}
+.portal-count{font-size:.86rem;color:var(--muted);margin:12px 0 18px}.portal-empty{padding:22px;background:#eaf2e9;border-radius:12px;color:var(--muted)}
+.media-dialog{border:0;border-radius:16px;background:#102d29;color:white;width:min(980px,94vw);max-height:90vh;padding:16px;overflow:auto}.media-dialog::backdrop{background:#071d17d9}.dialog-top{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:11px}.dialog-top button,.dialog-controls button{background:#285a46;color:white;border:1px solid #a0c4ad;border-radius:7px;padding:8px 13px;cursor:pointer;font:inherit}.dialog-image{width:100%;max-height:62vh;object-fit:contain;background:#081e19;display:block}.dialog-controls{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}.media-dialog p{color:#d0e4d5;margin:8px 0}.slide-frame{width:100%;aspect-ratio:16/9;border:0;background:#fff}
+@media(max-width:850px){.portal-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.album-grid,.teaching-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.album-grid,.teaching-grid{grid-template-columns:1fr}.portal-filters{gap:8px}.portal-filters label:first-child{grid-column:1/-1}.nav-inner{gap:8px}.links{gap:9px 13px}section[id]{scroll-margin-top:145px}}
 </style>
 </head>
 <body>
-<header class="nav"><div class="container nav-inner"><a class="brand" href="#inicio">HF <span>│ AGRICULTURAL RESEARCH</span></a><nav class="links" aria-label="Navegación principal"><a href="#publicaciones">Publicaciones</a><a href="#investigacion">Investigación</a><a href="#proyectos">Proyectos</a><a href="#recursos">Recursos</a><a href="#perfil">Perfil</a></nav></div></header>
+<header class="nav"><div class="container nav-inner"><a class="brand" href="#inicio">HF <span>│ AGRICULTURAL RESEARCH</span></a><nav class="links" aria-label="Navegación principal"><a href="#publicaciones">Publicaciones</a><a href="#investigacion">Investigación</a><a href="#proyectos">Proyectos</a><a href="#galeria">Galería</a><a href="#docencia">Docencia</a><a href="#recursos">Recursos</a><a href="#perfil">Perfil</a></nav></div></header>
 <main>
 <section class="hero" id="inicio"><div class="container hero-grid"><div><div class="eyebrow">Investigación aplicada · Agricultura de precisión</div><h1>Ciencia y tecnología para una <span>agricultura más eficiente</span></h1><div class="hero-identity"><strong>Hugo Javier Fernández</strong><span>Ingeniero Agrónomo · Magíster en Producción Vegetal</span></div><p>Investigación aplicada a cultivos industriales, agricultura de precisión y tecnologías geoespaciales para comprender la variabilidad de los sistemas productivos y contribuir a su manejo agronómico.</p><p style="font-size:.9rem">INTA · EECT Yuto &nbsp;|&nbsp; Universidad Nacional de Jujuy</p><div class="buttons"><a class="btn primary" href="#publicaciones">Explorar publicaciones ↗</a><a class="btn ghost" href="#investigacion">Líneas de investigación</a></div><div class="stats"><div class="stat"><strong>04</strong><small>Enlaces iniciales</small></div><div class="stat"><strong>INTA</strong><small>Repositorio institucional</small></div><div class="stat"><strong>AgTech</strong><small>Investigación aplicada</small></div></div></div><div class="hero-art" aria-label="Fotografía de campo de investigación"><img class="visual-photo" src="assets/portada-canaveral.jpg" alt="Cañaveral de una investigación agronómica" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌿</span><small>Territorio · Datos · Producción</small></div><span class="art-label">TERRITORIO × DATOS × PRODUCCIÓN</span></div></div></section>
 <section class="section alt" id="publicaciones"><div class="container"><div class="section-header"><div><div class="kicker">Producción científica</div><h2>Publicaciones y trabajos</h2><p class="lead">Acceso directo a trabajos disponibles públicamente en el Repositorio Institucional del INTA.</p></div></div><div class="toolbar"><input id="search" class="search" type="search" placeholder="Buscar por título o temática…" aria-label="Buscar publicaciones"><div class="filters" aria-label="Filtrar publicaciones"><button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="teledeteccion">Teledetección</button><button class="filter" data-filter="lidar">UAV-LiDAR</button><button class="filter" data-filter="tesis">Tesis</button></div></div><div id="sheet-status" class="note" role="status">Mostrando publicaciones iniciales. Para activar la sincronización, configurá la URL pública de Google Sheets.</div><div class="pub-grid" id="pub-grid">
@@ -51,9 +72,14 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-ser
 </div><p class="empty" id="empty">No se encontraron publicaciones con esos criterios.</p><p class="note">Los títulos y metadatos provisionales se deben contrastar con las fichas oficiales antes de la difusión definitiva. Los enlaces fueron aportados por el autor.</p></div></section>
 <section class="section" id="investigacion"><div class="container"><div class="kicker">Áreas de trabajo</div><h2>Líneas de investigación</h2><p class="lead" style="margin-bottom:28px">Integración de agronomía, información territorial y tecnologías de observación para generar conocimiento aplicable a sistemas productivos regionales.</p><div class="grid"><div class="tile"><div class="tile-image"><img src="assets/cana-investigacion.jpg" alt="Imagen de Caña de azúcar" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌱</span><small>Caña de azúcar</small></div></div><div class="tile-body"><h3>Caña de azúcar</h3><p>Ecofisiología, manejo agronómico, productividad y variabilidad espacial de los cañaverales.</p></div></div><div class="tile"><div class="tile-image"><img src="assets/mapa-ambientes.jpg" alt="Imagen de Teledetección y SIG" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌱</span><small>Teledetección y SIG</small></div></div><div class="tile-body"><h3>Teledetección y SIG</h3><p>Series satelitales, índices espectrales y análisis multitemporal de cultivos.</p></div></div><div class="tile"><div class="tile-image"><img src="assets/dron-lidar.jpg" alt="Imagen de Drones y UAV-LiDAR" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌱</span><small>Drones y UAV-LiDAR</small></div></div><div class="tile-body"><h3>Drones y UAV-LiDAR</h3><p>Evaluación de la estructura del dosel y validación de ambientes productivos.</p></div></div><div class="tile"><div class="tile-image"><img src="assets/suelo-ambientes.jpg" alt="Imagen de Manejo por ambientes" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌱</span><small>Manejo por ambientes</small></div></div><div class="tile-body"><h3>Manejo por ambientes</h3><p>Caracterización de la heterogeneidad edáfica y productiva para decisiones diferenciadas.</p></div></div><div class="tile"><div class="tile-image"><img src="assets/riego-nutricion.jpg" alt="Imagen de Agua y nutrición" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌱</span><small>Agua y nutrición</small></div></div><div class="tile-body"><h3>Agua y nutrición</h3><p>Evaluación de prácticas de riego, fertilización y eficiencia en el uso de recursos.</p></div></div><div class="tile"><div class="tile-image"><img src="assets/sanidad-bioinsumos.jpg" alt="Imagen de Sanidad y bioinsumos" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>🌱</span><small>Sanidad y bioinsumos</small></div></div><div class="tile-body"><h3>Sanidad y bioinsumos</h3><p>Evaluación de herramientas para diagnóstico y manejo de problemas fitosanitarios.</p></div></div></div></div></section>
 <section class="section alt" id="proyectos"><div class="container"><div class="kicker">Trabajo aplicado</div><h2>Proyectos y colaboraciones</h2><div class="split"><div><h3>AgTech para sistemas productivos regionales</h3><p class="muted">Integración de herramientas satelitales, drones, sensores y análisis espacial para caracterizar ambientes productivos y apoyar decisiones agronómicas en Salta y Jujuy.</p></div><div><h3>Ambientes productivos en caña de azúcar</h3><p class="muted">Análisis multianual de la variabilidad espectral y evaluación de su correspondencia con información de suelo y variables estructurales del cultivo.</p></div></div><p class="note">Descripciones de líneas de trabajo; se incorporarán fichas de proyectos y enlaces oficiales cuando estén disponibles.</p></div></section>
+<section class="section" id="galeria"><div class="container"><div class="kicker">Investigación y territorio</div><h2>Galería de campo</h2><p class="lead">Registro visual de ensayos, cultivos, visitas técnicas y tecnologías aplicadas.</p><div class="portal-filters"><label>Buscar<input type="search" id="gal-search" placeholder="Cultivo, lugar o actividad…"></label><label>Álbum<select id="gal-album"><option value="">Todos</option></select></label><label>Categoría<select id="gal-categoria"><option value="">Todos</option></select></label><label>Año<select id="gal-anio"><option value="">Todos</option></select></label></div><p id="gal-count" class="portal-count" role="status"></p><div id="gal-grid"></div></div></section>
+<section class="section alt" id="docencia"><div class="container"><div class="kicker">Facultad de Ciencias Agrarias · UNJu</div><h2>Docencia y materiales académicos</h2><p class="lead">Cultivos Industriales · Ingeniería Agronómica. Presentaciones, trabajos prácticos y otros recursos de consulta.</p><div class="portal-filters"><label>Buscar<input type="search" id="doc-search" placeholder="Título, cultivo o tema…"></label><label>Unidad temática<select id="doc-unidad"><option value="">Todos</option></select></label><label>Material<select id="doc-tipo"><option value="">Todos</option></select></label><label>Año<select id="doc-anio"><option value="">Todos</option></select></label></div><p id="doc-count" class="portal-count" role="status"></p><div id="doc-grid" class="teaching-grid"></div></div></section>
 <section class="section" id="recursos"><div class="container"><div class="kicker">Conocimiento abierto</div><h2>Recursos técnicos</h2><p class="lead">Espacio reservado para presentaciones, material de divulgación, metodologías, mapas y scripts de análisis geoespacial que se decida compartir públicamente.</p><div class="grid" style="margin-top:28px"><div class="tile"><div class="icon">📊</div><h3>Presentaciones</h3><p>Diapositivas y pósteres científicos de acceso público.</p></div><div class="tile"><div class="icon">💻</div><h3>Código y herramientas</h3><p>Scripts de Google Earth Engine, flujos SIG y recursos reproducibles.</p></div><div class="tile"><div class="icon">📘</div><h3>Divulgación</h3><p>Notas técnicas y materiales para estudiantes y profesionales.</p></div></div></div></section>
 <section class="section alt" id="perfil"><div class="container split"><div><div class="kicker">Sobre mí</div><h2>Perfil profesional</h2><p>Ingeniero Agrónomo y Magíster en Producción Vegetal. Investigador vinculado al INTA EECT Yuto y docente en la Universidad Nacional de Jujuy.</p><p>Mi actividad se orienta al estudio de cultivos industriales y a la evaluación de tecnologías que permiten interpretar la variabilidad de los sistemas agrícolas y fortalecer la toma de decisiones agronómicas.</p><p class="note">Los perfiles académicos y vías de contacto se agregarán una vez que se disponga de sus enlaces públicos confirmados.</p></div><aside class="profile-card"><div class="profile-photo"><img src="assets/perfil.jpg" alt="Fotografía profesional de Hugo Javier Fernández" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="visual-fallback" hidden><span>HF</span><small>Perfil académico</small></div></div><h3>Instituciones y producción científica</h3><div class="list-links"><a href="https://repositorio.inta.gob.ar/" target="_blank" rel="noopener noreferrer">Repositorio Institucional INTA ↗</a><a href="#publicaciones">Mis publicaciones ↗</a></div><p class="note">Próximamente: ORCID, Google Scholar, ResearchGate, LinkedIn y contacto profesional.</p></aside></div></section>
-</main><footer class="footer"><div class="container"><span>© <span id="year"></span> Hugo Javier Fernández · Portfolio científico</span><span>Investigación · Agricultura · Tecnología</span></div></footer>
+</main>
+<dialog id="photo-dialog" class="media-dialog" aria-labelledby="photo-title"><div class="dialog-top"><strong id="photo-title"></strong><button type="button" id="photo-close" aria-label="Cerrar imagen">Cerrar ×</button></div><img id="photo-large" class="dialog-image" alt=""><p id="photo-caption"></p><div class="dialog-controls"><button id="photo-prev" type="button">← Anterior</button><span id="photo-position"></span><button id="photo-next" type="button">Siguiente →</button></div></dialog>
+<dialog id="slide-dialog" class="media-dialog" aria-label="Presentación"><div class="dialog-top"><strong id="slide-title"></strong><button type="button" id="slide-close">Cerrar ×</button></div><iframe id="slide-frame" class="slide-frame" title="Presentación de Google Slides" allowfullscreen></iframe></dialog>
+<footer class="footer"><div class="container"><span>© <span id="year"></span> Hugo Javier Fernández · Portfolio científico</span><span>Investigación · Agricultura · Tecnología</span></div></footer>
 <script>
 // CONFIGURACIÓN: pegá aquí la URL CSV publicada de Google Sheets (Archivo > Compartir > Publicar en la Web > CSV).
 const PUBLICACIONES_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRJn3aUSmN-5SaGz5zf2NNFSBrgx78yYBjJjXBXzTV_dNqZQoJHJ9gp6YB7JxHejpeL-m-lZoWj2kKE/pub?gid=525808782&single=true&output=csv';
@@ -64,7 +90,7 @@ const empty=document.querySelector('#empty');
 const status=document.querySelector('#sheet-status');
 let selected='todos';
 function normalize(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
-function update(){const q=normalize(search.value.trim());let shown=0;[...grid.querySelectorAll('.publication')].forEach(p=>{const hay=normalize(p.dataset.title+' '+p.dataset.tags+' '+p.innerText);const match=(selected==='todos'||normalize(p.dataset.tags).includes(selected))&&hay.includes(q);p.hidden=!match;if(match)shown++});empty.style.display=shown?'none':'block'}
+function update(){const q=normalize(search.value.trim());let shown=0;[...grid.querySelectorAll('.publication')].forEach(p=>{const hay=normalize(p.dataset.title+' '+p.dataset.tags+' '+p.textContent);const match=(selected==='todos'||normalize(p.dataset.tags).includes(selected))&&hay.includes(q);p.hidden=!match;if(match)shown++});empty.style.display=shown?'none':'block'}
 search.addEventListener('input',update);
 buttons.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));update()}));
 document.querySelector('#year').textContent=new Date().getFullYear();
@@ -73,5 +99,120 @@ function node(tag,cls,value){const e=document.createElement(tag);if(cls)e.classN
 function draw(records){grid.replaceChildren();for(const p of records){if(!/^https:\/\//i.test(p.url||''))continue;const card=node('article','publication');card.dataset.tags=[p.tema,p.tipo,p.palabras_clave,p.fuente].join(' ');card.dataset.title=p.titulo||'';const cover=node('div','pub-cover');const coverImg=node('img');const imageById={'tesis':'tesis.jpg','soil-2026':'soil-gradients.jpg','satca-2026':'satca.jpg','lidar-2026':'uav-lidar.jpg'};const safeId=String(p.id||'').replace(/[^a-z0-9_-]/gi,'');coverImg.src='assets/'+(imageById[safeId]||('publicacion-'+safeId+'.jpg'));coverImg.alt='Imagen ilustrativa de '+(p.titulo||'la publicación');coverImg.loading='lazy';const coverFallback=node('div','cover-placeholder',p.tema||'PUBLICACIÓN CIENTÍFICA');coverFallback.hidden=true;coverImg.onerror=()=>{coverImg.hidden=true;coverFallback.hidden=false};cover.append(coverImg,coverFallback);card.append(cover);const content=node('div','pub-content');content.append(node('div','meta',[p.anio,p.tipo,p.tema].filter(Boolean).join(' · ')));content.append(node('h3','',p.titulo||'Sin título'));if(p.autores)content.append(node('div','',p.autores));if(p.fuente)content.append(node('small','muted',p.fuente));if(p.resumen)content.append(node('p','',p.resumen));const a=node('a','pub-link','Consultar publicación ↗');a.href=p.url;a.target='_blank';a.rel='noopener noreferrer';content.append(a);card.append(content);grid.append(card)}update()}
 async function loadSheet(){if(!PUBLICACIONES_CSV_URL){update();return}status.textContent='Actualizando publicaciones desde Google Sheets…';try{const url=new URL(PUBLICACIONES_CSV_URL);if(url.protocol!=='https:')throw Error('Se requiere URL HTTPS');const response=await fetch(url.href,{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);const records=parseCSV(await response.text());if(!records.length||!records[0].titulo||!records[0].url)throw Error('Columnas titulo/url ausentes o tabla vacía');draw(records);status.textContent=records.length+' publicaciones cargadas desde Google Sheets.'}catch(e){status.textContent='No se pudo actualizar la planilla. Se muestran las publicaciones guardadas en el sitio.';update();console.warn('Google Sheets:',e)}}
 loadSheet();
+
+// Las direcciones CSV nuevas se leen de configuracion.json. La fuente de publicaciones no cambia.
+const galFallback=[{"id": "campo-01", "album": "Cañaverales", "titulo": "Cañaveral", "categoria": "Caña de azúcar", "fecha": "", "anio": "", "ubicacion": "", "descripcion": "Vista del cultivo", "imagen_url": "assets/portada-canaveral.jpg", "publicar": "SI"}, {"id": "campo-02", "album": "Cañaverales", "titulo": "Investigación en caña de azúcar", "categoria": "Caña de azúcar", "fecha": "", "anio": "", "ubicacion": "", "descripcion": "Registro de campo", "imagen_url": "assets/cana-investigacion.jpg", "publicar": "SI"}, {"id": "campo-03", "album": "Tecnologías y monitoreo", "titulo": "Drones y UAV-LiDAR", "categoria": "Drones", "fecha": "", "anio": "", "ubicacion": "", "descripcion": "Registro de tecnología aplicada", "imagen_url": "assets/dron-lidar.jpg", "publicar": "SI"}, {"id": "campo-04", "album": "Caracterización de ambientes", "titulo": "Suelos y ambientes", "categoria": "Suelos", "fecha": "", "anio": "", "ubicacion": "", "descripcion": "Registro de caracterización agronómica", "imagen_url": "assets/suelo-ambientes.jpg", "publicar": "SI"}];
+const portal = {gal:{rows:galFallback,fields:['album','categoria','anio']},doc:{rows:[],fields:['unidad','tipo','anio']}};
+function safeLink(value, image=false){
+  const v=String(value||'').trim();
+  if(!v)return '';
+  if(image&&/^assets\/[a-z0-9_./-]+\.(jpg|jpeg|png|webp|gif|avif)$/i.test(v)&&!v.includes('..'))return v;
+  try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}
+}
+function activeRecord(r){return ['si','sí','true','1','publicado'].includes(String(r.publicar||'').trim().toLowerCase())}
+function sortedRows(rows){return [...rows].sort((a,b)=>String(b.fecha||b.anio||'').localeCompare(String(a.fecha||a.anio||'')))}
+function fillSelects(prefix){
+  const state=portal[prefix];
+  for(const f of state.fields){
+    const sel=document.getElementById(prefix+'-'+f), old=sel.value;
+    sel.replaceChildren(new Option('Todos',''));
+    const values=[...new Set(state.rows.map(r=>r[f]).filter(Boolean))].sort((a,b)=>f==='anio'?b.localeCompare(a):a.localeCompare(b,'es'));
+    for(const v of values)sel.add(new Option(v,v));
+    if(values.includes(old))sel.value=old;
+  }
+}
+function filterRows(prefix){
+  const state=portal[prefix], q=normalize(document.getElementById(prefix+'-search').value.trim());
+  return sortedRows(state.rows.filter(r=>state.fields.every(f=>{const v=document.getElementById(prefix+'-'+f).value;return !v||r[f]===v})&&normalize(Object.values(r).join(' ')).includes(q)));
+}
+function textIf(parent,tag,cls,value){if(value)parent.append(node(tag,cls,value))}
+function placeholder(parent,label){parent.append(node('p','portal-empty',label))}
+function attachImage(img,src,fallback){img.onerror=()=>{img.hidden=true;if(fallback)fallback.hidden=false};img.src=src}
+let galleryVisible=[], photoIndex=0, photoTrigger=null;
+const photoDialog=document.getElementById('photo-dialog');
+function showPhoto(i){
+  if(!galleryVisible.length)return;
+  photoIndex=(i+galleryVisible.length)%galleryVisible.length;
+  const r=galleryVisible[photoIndex], img=document.getElementById('photo-large');
+  document.getElementById('photo-title').textContent=r.titulo;
+  document.getElementById('photo-caption').textContent=[r.fecha||r.anio,r.ubicacion,r.descripcion].filter(Boolean).join(' · ');
+  document.getElementById('photo-position').textContent=(photoIndex+1)+' / '+galleryVisible.length;
+  img.alt=r.titulo;img.src=safeLink(r.imagen_url,true);
+  for(const id of ['photo-prev','photo-next'])document.getElementById(id).disabled=galleryVisible.length<2;
+}
+function renderGallery(){
+  const list=filterRows('gal'), target=document.getElementById('gal-grid');galleryVisible=list;target.replaceChildren();
+  document.getElementById('gal-count').textContent=list.length+' fotografías · '+new Set(list.map(r=>r.album||'Campo')).size+' álbumes';
+  if(!list.length){placeholder(target,'No hay fotografías para esta búsqueda.');return}
+  const groups=new Map();
+  for(const r of list){const a=r.album||'Campo';if(!groups.has(a))groups.set(a,[]);groups.get(a).push(r)}
+  for(const [title,rows] of groups){
+    const album=node('div','album');album.append(node('h3','',title));const cards=node('div','album-grid');
+    for(const r of rows){
+      const card=node('article','field-card'), button=node('button','field-photo');button.type='button';button.setAttribute('aria-label','Ampliar '+r.titulo);
+      const img=node('img');img.alt=r.titulo;img.loading='lazy';const mark=node('span','','Ampliar ↗');
+      const fail=node('div','visual-fallback','Imagen no disponible');fail.hidden=true;attachImage(img,safeLink(r.imagen_url,true),fail);
+      button.append(img,fail,mark);button.onclick=()=>{photoTrigger=button;showPhoto(galleryVisible.indexOf(r));photoDialog.showModal()};
+      const body=node('div','field-body');textIf(body,'div','meta',r.categoria);body.append(node('h4','',r.titulo));textIf(body,'div','field-meta',[r.fecha||r.anio,r.ubicacion].filter(Boolean).join(' · '));textIf(body,'p','',r.descripcion);card.append(button,body);cards.append(card);
+    }album.append(cards);target.append(album);
+  }
+}
+document.getElementById('photo-close').onclick=()=>photoDialog.close();
+document.getElementById('photo-prev').onclick=()=>showPhoto(photoIndex-1);
+document.getElementById('photo-next').onclick=()=>showPhoto(photoIndex+1);
+photoDialog.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();showPhoto(photoIndex-1)}if(e.key==='ArrowRight'){e.preventDefault();showPhoto(photoIndex+1)}});
+photoDialog.addEventListener('close',()=>photoTrigger?.focus());
+const slideDialog=document.getElementById('slide-dialog'), slideFrame=document.getElementById('slide-frame');
+document.getElementById('slide-close').onclick=()=>slideDialog.close();
+slideDialog.addEventListener('close',()=>{slideFrame.removeAttribute('src')});
+function slideEmbed(url){
+  try{const u=new URL(url);if(u.hostname==='docs.google.com'&&/^\/presentation\/d\/e\/[\w-]+\/(pub|embed)\/?$/.test(u.pathname)){u.pathname=u.pathname.replace(/\/(pub|embed)\/?$/,'/embed');return u.href}}catch{}return '';
+}
+function renderTeaching(){
+ const list=filterRows('doc'),target=document.getElementById('doc-grid');target.replaceChildren();
+ document.getElementById('doc-count').textContent=list.length+' materiales disponibles';
+ if(!list.length){placeholder(target,'Todavía no hay materiales publicados para esta selección.');return}
+ for(const r of list){
+   const card=node('article','teaching-card'), cover=node('div','teaching-cover'), label=node('span','',r.tipo||'Material académico');cover.append(label);
+   const imgUrl=safeLink(r.portada_url,true);
+   if(imgUrl){const im=node('img');im.alt=r.titulo;im.loading='lazy';label.hidden=true;attachImage(im,imgUrl,label);cover.append(im)}
+   const body=node('div','teaching-body');textIf(body,'div','meta',[r.anio,r.unidad,r.tipo].filter(Boolean).join(' · '));body.append(node('h3','',r.titulo));textIf(body,'p','',r.descripcion);
+   const actions=node('div','material-actions');
+   for(const [key,label] of [['pdf_url','Ver PDF ↗'],['pptx_url','Abrir PowerPoint ↗'],['slides_url','Abrir Google Slides ↗']]){
+     const url=safeLink(r[key]);if(!url)continue;
+     const a=node('a','',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);
+     const embed=key==='slides_url'&&slideEmbed(url);
+     if(embed){const b=node('button','','Ver aquí');b.type='button';b.onclick=()=>{document.getElementById('slide-title').textContent=r.titulo;slideFrame.src=embed;slideDialog.showModal()};actions.append(b)}
+   }
+   body.append(actions);card.append(cover,body);target.append(card);
+ }
+}
+for(const prefix of ['gal','doc']){
+  const render=prefix==='gal'?renderGallery:renderTeaching;
+  document.getElementById(prefix+'-search').addEventListener('input',render);
+  for(const f of portal[prefix].fields)document.getElementById(prefix+'-'+f).addEventListener('change',render);
+  fillSelects(prefix);render();
+}
+async function readPortalCSV(url,fields){
+  const u=new URL(url);
+  if(u.protocol!=='https:'||u.hostname!=='docs.google.com'||!u.pathname.startsWith('/spreadsheets/d/e/')||u.searchParams.get('output')!=='csv')throw Error('URL CSV inválida');
+  const res=await fetch(u.href,{cache:'no-store',signal:AbortSignal.timeout(15000)});
+  if(!res.ok)throw Error('CSV '+res.status);
+  const raw=await res.text(), head=raw.replace(/^\uFEFF/,'').split(/\r?\n/,1)[0].split(',').map(x=>x.trim().replace(/^"|"$/g,''));
+  if(!fields.every(f=>head.includes(f)))throw Error('Cabeceras incompatibles');
+  return parseCSV(raw);
+}
+async function initPortal(){
+  let config;try{const res=await fetch('configuracion.json',{cache:'no-store'});if(!res.ok)throw Error('Configuración no disponible');config=await res.json()}catch(e){console.info('Galería inicial / docencia sin conectar:',e);return}
+  await Promise.all([['gal','galeria_csv',['id','album','titulo','categoria','fecha','anio','ubicacion','descripcion','imagen_url','publicar'],renderGallery],['doc','docencia_csv',['id','titulo','unidad','tipo','anio','descripcion','pdf_url','pptx_url','slides_url','portada_url','publicar'],renderTeaching]].map(async ([prefix,key,cols,render])=>{
+    if(!config[key])return;
+    try{
+      const all=await readPortalCSV(config[key],cols);
+      portal[prefix].rows=all.filter(r=>activeRecord(r)&&r.titulo&&(prefix==='gal'?safeLink(r.imagen_url,true):['pdf_url','pptx_url','slides_url'].some(k=>safeLink(r[k]))));
+      fillSelects(prefix);render();
+    }catch(e){console.warn(key,e);document.getElementById(prefix+'-count').textContent+=' · No se pudo actualizar el origen de datos.'}
+  }))
+}
+initPortal();
 </script>
 </body></html>
